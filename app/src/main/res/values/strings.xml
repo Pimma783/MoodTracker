@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Mood Tracker</string>
+    <string name="student_name">Name: Phanusak Jongaksorn</string>
+    <string name="student_id">Student Id: 6704101364</string>
+    <string name="hint_mood">Mood Today</string>
+    <string name="btn_happy">😊 Happy</string>
+    <string name="btn_neutral">😐 Neutral</string>
+    <string name="btn_sad">😢 Sad</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_history">History</string>
+    <string name="btn_exit">Exit</string>
+    <string name="history_title">Mood History</string>
+    <string name="btn_back">Back</string>
+</resources>
